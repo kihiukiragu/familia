@@ -9,7 +9,7 @@ flowchart TD
     GreatGreatGrandDad("Kihiu (Original) from Kirinyaga (escaped to Gakindu from nearby village after being accused of killing someone!!!)")
     GreatGreatGrandMum("Kabura Original")
     GreatGrandDad("Itume (had several wives)")
-    GreatGrandMum("Wangeci wife of Itum (Great-GrandMa)- had a sister called Wanjugu - Mum to Mrs Kanyago. Also brother called Charles Kamau")
+    GreatGrandMum("Wangeci wife of Itume (Great-GrandMa)- had a sister called Wanjugu - Mum to Mrs Kanyago. Also brother called Charles Kamau")
     GreatGrandStepMum1("Waruguguru")
     GreatGrandStepMum2("Gacore")
     GreatGrandStepMum3("Kigumo (from Murang'a)")
@@ -53,7 +53,7 @@ flowchart TD
     %% -- GrandDad's half siblings
     GrandDadHalfBrother("Kihiu - Baba Wilson Ndirangu")
 
-    subgraph GreatGreatGrandParents["Great Great Grand Parents"]
+    subgraph GreatGreatGrandParents["BEGINNING: Great Great Grand Parents"]
         direction LR
         GreatGreatGrandDad === GreatGreatGrandMum
     end
